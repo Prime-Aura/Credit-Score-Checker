@@ -1,4 +1,4 @@
-# Credit Score Checker - MVP
+# CrediSure - MVP
 
 A secure, consumer-facing credit score checker platform that provides credit analysis and personalized recommendations. This MVP simulates the credit checking process with demo data while maintaining a production-ready architecture for future TransUnion API integration.
 
@@ -40,7 +40,7 @@ A secure, consumer-facing credit score checker platform that provides credit ana
 
 ```bash
 git clone <repository-url>
-cd Credit-Score-Checker
+cd CrediSure
 npm install
 ```
 
@@ -60,7 +60,7 @@ DB_HOST=localhost
 DB_PORT=3306
 DB_USER=root
 DB_PASSWORD=your_password
-DB_NAME=credit_score_checker
+DB_NAME=credisure
 
 # JWT Configuration
 JWT_SECRET=your-super-secret-jwt-key-change-in-production

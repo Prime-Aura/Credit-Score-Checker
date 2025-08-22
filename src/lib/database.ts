@@ -8,7 +8,7 @@ const sequelize = new Sequelize({
   port: parseInt(process.env.DB_PORT || '3306'),
   username: process.env.DB_USER || 'root',
   password: process.env.DB_PASSWORD || '',
-  database: process.env.DB_NAME || 'credit_score_checker',
+  database: process.env.DB_NAME || 'credisure',
   logging: process.env.NODE_ENV === 'development' ? console.log : false,
   pool: {
     max: 5,

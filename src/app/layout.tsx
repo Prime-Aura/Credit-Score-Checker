@@ -13,7 +13,7 @@ const systemFonts = [
 ].join(', ');
 
 export const metadata: Metadata = {
-  title: "Credit Score Checker - Secure Credit Analysis",
+  title: "CrediSure - Secure Credit Analysis",
   description: "Check your credit score securely and get personalized recommendations to improve your financial health.",
   keywords: "credit score, credit report, financial health, credit analysis, TransUnion",
 };

@@ -21,8 +21,8 @@ async function initializeMySQLDatabase() {
     console.log('✅ Connected to MySQL server successfully.');
 
     // Create database if it doesn't exist
-    await sequelize.query(`CREATE DATABASE IF NOT EXISTS ${process.env.DB_NAME || 'credit_score_checker'}`);
-    console.log(`✅ Database '${process.env.DB_NAME || 'credit_score_checker'}' created/verified.`);
+    await sequelize.query(`CREATE DATABASE IF NOT EXISTS ${process.env.DB_NAME || 'credisure'}`);
+    console.log(`✅ Database '${process.env.DB_NAME || 'credisure'}' created/verified.`);
 
     // Close connection and reconnect with database specified
     await sequelize.close();
@@ -35,7 +35,7 @@ async function initializeMySQLDatabase() {
       port: parseInt(process.env.DB_PORT || '3306'),
       username: process.env.DB_USER || 'root',
       password: process.env.DB_PASSWORD || '',
-      database: process.env.DB_NAME || 'credit_score_checker',
+      database: process.env.DB_NAME || 'credisure',
       logging: console.log,
       pool: {
         max: 5,

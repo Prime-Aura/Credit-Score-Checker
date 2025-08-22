@@ -175,7 +175,7 @@ export default function Dashboard() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between h-16">
             <div className="flex items-center">
-              <h1 className="text-2xl font-bold text-indigo-600">CreditScore</h1>
+                             <h1 className="text-2xl font-bold text-indigo-600">CrediSure</h1>
             </div>
             <div className="flex items-center space-x-4">
               <span className="text-gray-700">Welcome, {user?.name}</span>
@@ -194,9 +194,9 @@ export default function Dashboard() {
         {!dashboardData?.hasReport ? (
           <div className="bg-white rounded-lg shadow p-6">
             <div className="text-center mb-8">
-              <h2 className="text-2xl font-bold text-gray-900 mb-2">
-                Welcome to CreditScore
-              </h2>
+                             <h2 className="text-2xl font-bold text-gray-900 mb-2">
+                 Welcome to CrediSure
+               </h2>
               <p className="text-gray-600">
                 Upload your credit report to get started with personalized insights and recommendations.
               </p>
